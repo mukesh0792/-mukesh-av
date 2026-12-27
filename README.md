@@ -56,7 +56,7 @@ Audited the 2-page owner-uploaded PDF `Kumar Cinema Service Technician & AV.pdf`
 - Added the source CV's **Outlook email address** as a secondary contact, keeping the existing publicly published Gmail contact. Owner's **personal mobile phone number was intentionally not published**.
 - Preserved owner-corrected Qube progression: Engineer (Jul 2011), Senior Engineer (Jul 2015), Team Coordinator (May 2023), with PVR INOX from 26 Dec 2024. The source PDF's combined Team Coordinator tenure conflicts with these newer direct confirmations.
 - The PDF states 14+ years; the website retains **automatically calculated experience starting July 2011** instead of the stale rounded figure.
-- The PDF reports **80+ screens** and **99%+ uptime**, but these were *not* added as public quantitative performance claims because the source alone does not provide independent evidence or defined measurement periods.
+- The owner confirmed **80+ screens** on 28 December 2026, and it is now shown for the PVR INOX role. The PDF's **99%+ uptime** is not published, and the owner asked for no uptime or downtime percentage for PVR INOX.
 - Website retains Diploma in Computer Hardware & Networking (IHT Moradabad, 2010); earlier-school qualifications, passport status and 30-day notice are omitted from evergreen public portfolio content because they are less important or may become stale.
 - The user's uploaded source PDF is **not** copied or linked on the public website.
 
@@ -170,7 +170,7 @@ The older public `resume.html` summary has become a **resume selector** offering
 - Plain HTML5, CSS and a small JavaScript enhancement. **No package installation, frameworks, analytics, trackers, cookies, servers or forms.**
 - Locally served stylesheet, favicon, portrait, JavaScript, plus in-repo Barco, Christie, Dante and NEC logo files. A single Qube Cinema employer-logo image is hosted externally; PVR INOX uses text/CSS to show its star-separated wordmark. Fonts use operating system fonts.
 - Dynamic experience is derived from July 2011 using calendar months in Asia/Kolkata on both pages. Since the exact joining day is not documented, the text clearly says approximate; HTML without JavaScript falls back to a timeless “since July 2011”. It updates on page load, visibility return, and hourly for long-open tabs. LinkedIn and GitHub are ordinary outbound links.
-- Public professional summary at \`resume.html\` (print-friendly); existing \`resume.pdf\` is **not linked** until its content is reviewed for currency.
+- Public professional summary at \`resume.html\` (print-friendly); \`resume.pdf\` is a print of that page (regenerate it when \`resume.html\` changes) and is not linked from the site.
 - Semantically structured headings, responsive layout, skip navigation, keyboard focus, reduced-motion support, explicit text labels and meaningful image alt text.
 
 ## Security review
