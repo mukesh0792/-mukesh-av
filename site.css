@@ -1,0 +1,88 @@
+@font-face{font-family:"Anek Latin";src:url("./anek-latin.woff2") format("woff2");font-weight:100 800;font-display:swap}
+:root{--ink:#1f1718;--soft:#5d5152;--red:#a81c28;--line:#ddd5d3;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 "Anek Latin",system-ui,sans-serif}
+.wrap{width:min(100% - 40px,1080px);margin-inline:auto}
+a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+h1,h2{font-weight:700;letter-spacing:-.015em;line-height:1.06}
+h1{font-size:clamp(38px,5.4vw,62px);max-width:14em;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,40px)}
+h3{font-size:22px;font-weight:650;line-height:1.25}
+small{font-size:inherit;font-weight:400;color:var(--soft)}
+.skip-link{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px}
+.skip-link:focus{top:12px}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;padding-block:20px}
+.name{font-weight:700;font-size:20px;color:inherit;text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:0 20px;margin-left:-4px}
+.top nav a{color:inherit;text-decoration:none;padding:8px 4px}
+.top nav a:hover{text-decoration:underline}
+
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:end;padding-block:44px 60px}
+.intro p{max-width:35em;margin-top:18px;font-size:20px}
+.intro img{width:100%;height:auto;display:block}
+.links a,.also a{display:inline-block;padding-block:6px;margin-right:22px}
+
+figure{margin:0}
+figure img{display:block;width:100%;height:auto}
+figcaption{color:var(--soft);font-size:16px;margin-top:8px}
+.pattern{background:#000}
+.pattern figcaption{color:#d9d2d0;margin-top:0;padding-block:10px 14px}
+
+section h2{margin-bottom:28px}
+#work h2{margin-top:56px}
+.kit{border-bottom:1px solid var(--line)}
+.kit div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 24px;padding-block:14px;border-top:1px solid var(--line)}
+.kit dt{font-weight:650}
+.kit dd{max-width:38em}
+.days{columns:2;column-gap:56px;margin-top:40px}
+.days div{break-inside:avoid;margin-bottom:28px}
+.days p{margin-top:6px}
+.days figure{margin-top:20px}
+
+#jobs,#certificates,#projects{padding-top:64px}
+.employer{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 24px;padding-bottom:12px}
+.employer ul,.certs{list-style:none;padding:0}
+.employer h3 small{display:block;font-size:18px}
+.employer li{margin-bottom:24px;max-width:38em}
+.employer b{font-size:20px;font-weight:650;margin-right:12px}
+.employer span{color:var(--soft)}
+.study{color:var(--soft);max-width:38em}
+#jobs .study{margin-left:214px}
+
+.certs{margin-bottom:22px}
+.certs li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;align-items:center;padding-block:16px;border-top:1px solid var(--line)}
+.certs li:last-child{border-bottom:1px solid var(--line)}
+.certs img{width:110px;height:48px;object-fit:contain;object-position:left center}
+.certs b{font-weight:600}
+.certs p{color:var(--soft)}
+.certs p b{color:var(--ink);margin-right:6px}
+
+.projects{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:56px}
+.projects p{margin-top:12px}
+
+footer{background:var(--red);color:#fff;margin-top:80px;padding-block:52px 36px}
+footer a{color:#fff}
+footer :focus-visible{outline-color:#fff}
+footer h2{margin-bottom:12px}
+.mail{font-size:clamp(23px,4.2vw,42px);font-weight:600;line-height:1.3;margin-block:20px 12px;overflow-wrap:anywhere}
+.fine{font-size:15px;margin-top:32px}
+
+@media(max-width:760px){
+  .intro{grid-template-columns:1fr;gap:28px;padding-block:20px 40px}
+  .intro img{width:180px;order:-1}
+  .top nav{gap:0 9px;font-size:17px}
+  .kit div,.employer{grid-template-columns:1fr}
+  .days{columns:1;margin-top:32px}
+  .employer li span{display:block}
+  .employer li:first-child{margin-top:4px}
+  #jobs .study{margin-left:0}
+  .certs li{grid-template-columns:76px minmax(0,1fr);gap:18px;align-items:start}
+  .certs img{width:76px;height:40px}
+  .projects{grid-template-columns:1fr;gap:36px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

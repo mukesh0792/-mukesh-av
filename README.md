@@ -1,4 +1,13 @@
-# Mukesh Kumar — Digital Cinema & AV Engineering Portfolio
+# Mukesh Kumar, portfolio
+
+## V12: plain redesign (28 December 2026)
+
+**Owner request:** the site looked AI-generated, so it should look and read like a person made it. This version replaces the V9 to V11 look. Older sections below are kept as history and no longer describe the page where they differ.
+
+- White page, one typeface (Anek Latin, self-hosted in `anek-latin.woff2`, licence in `anek-latin-LICENSE.txt`), one red. No cards, tags, section numbers, slogans, RGB light effect or projector drawing.
+- First-person text in simple words. Facts are unchanged. Write new text the same way, and never add a job story the owner has not told.
+- Photos `test-pattern.jpg` and `projector-part.jpg` come from the owner's own work photos. Do not publish photos that show serial numbers or barcodes.
+- `index.html` uses `site.css` and has no JavaScript. `resume.html` uses `resume.css` and `resume-actions.js` (print button only).
 
 ## V11 — One universal professional resume (29 October 2026)
 
@@ -168,15 +177,15 @@ The older public `resume.html` summary has become a **resume selector** offering
 
 ## Architecture
 - Plain HTML5, CSS and a small JavaScript enhancement. **No package installation, frameworks, analytics, trackers, cookies, servers or forms.**
-- Locally served stylesheet, favicon, portrait, JavaScript, plus in-repo Barco, Christie, Dante and NEC logo files. A single Qube Cinema employer-logo image is hosted externally; PVR INOX uses text/CSS to show its star-separated wordmark. Fonts use operating system fonts.
-- Dynamic experience is derived from July 2011 using calendar months in Asia/Kolkata on both pages. Since the exact joining day is not documented, the text clearly says approximate; HTML without JavaScript falls back to a timeless “since July 2011”. It updates on page load, visibility return, and hourly for long-open tabs. LinkedIn and GitHub are ordinary outbound links.
+- Locally served stylesheet, favicon, portrait, JavaScript, plus in-repo Barco, Christie, Dante and NEC logo files. The Q-SYS and Lightware logos load from Lightware; employers are shown as text. The font is self-hosted.
+- Experience is written as "since July 2011" and "15+ years"; nothing is calculated by script.
 - Public professional summary at \`resume.html\` (print-friendly); \`resume.pdf\` is a print of that page (regenerate it when \`resume.html\` changes) and is not linked from the site.
 - Semantically structured headings, responsive layout, skip navigation, keyboard focus, reduced-motion support, explicit text labels and meaningful image alt text.
 
 ## Security review
 - Document-level Content Security Policy (CSP) restricts scripts, images, CSS, forms, framing, third-party fetches, embedded objects and base URLs.
 - IMPORTANT: Meta CSP is not equivalent to **HTTP response security headers**. GitHub Pages does not permit custom response headers for project Pages. Directives such as \`frame-ancestors\` and \`sandbox\` **cannot be enforced through HTML meta CSP**; to enforce headers use a reverse proxy/CDN with header support, then verify browser response headers.
-- Untrusted user data is never rendered into HTML; minimal JS only sets year, copies a fixed public contact email and closes the mobile menu.
+- Untrusted user data is never rendered into HTML; the only script is the print button on the resume.
 - Contact button invokes the visitor's email client; this is intentionally **not represented as a server-side enquiry form**. There is no outbound API collection.
 - No API keys, credentials or production/internal operational logs should be committed. Avoid uploading confidential site photos, identifiable equipment serial numbers or sensitive documents.
 - Static site cannot guarantee protection against hosting-account compromise; secure GitHub account with 2FA/passkeys, restrict repo writers, protect \`main\` and review dependencies/changes.
