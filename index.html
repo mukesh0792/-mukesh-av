@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' https://www.lightware.com https://assets.prod.lwm.lightware.com; font-src 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' https://www.lightware.com https://assets.prod.lwm.lightware.com; font-src 'self'; base-uri 'self'; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#ffffff">
   <title>Mukesh Kumar, cinema projection and sound engineer</title>
@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://mukesh0792.github.io/-mukesh-av/">
   <meta property="og:image" content="https://mukesh0792.github.io/-mukesh-av/mukesh.png">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="./site.css?v=2">
+  <link rel="stylesheet" href="./site.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -122,7 +122,22 @@
   <footer id="contact">
     <div class="wrap">
       <h2>Write to me</h2>
-      <p>About a cinema job, a projector problem, or either of the projects above.</p>
+      <p>About a cinema job, a projector problem, or either of the projects above. Your message comes to my email, and I'll reply from there.</p>
+      <form class="enquiry" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+        <input type="hidden" name="subject" value="Enquiry from my website">
+        <input type="hidden" name="redirect" value="https://mukesh0792.github.io/-mukesh-av/thanks.html">
+        <input type="checkbox" name="botcheck" hidden tabindex="-1" autocomplete="off" aria-label="Leave this empty">
+        <label for="enquiry-name">Your name</label>
+        <input id="enquiry-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+        <label for="enquiry-email">Your email</label>
+        <input id="enquiry-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+        <label for="enquiry-message">What is the work?</label>
+        <textarea id="enquiry-message" name="message" rows="5" maxlength="3000" required></textarea>
+        <button type="submit">Send</button>
+        <p class="note">The form is sent to me through a service called Web3Forms.</p>
+      </form>
+      <p>Or write to me directly:</p>
       <p class="mail"><a href="mailto:mukesh.projection@gmail.com">mukesh.projection@gmail.com</a></p>
       <p class="also"><a href="mailto:mukesh0792@outlook.com">mukesh0792@outlook.com</a> <a href="https://www.linkedin.com/in/mukesh-kumar-1a42bb23">LinkedIn</a> <a href="https://github.com/mukesh0792">GitHub</a> <a href="https://www.facebook.com/share/1Jtk66hXDC/">Facebook</a></p>
       <p class="fine">Mukesh Kumar, Jaipur. Company logos belong to their owners and only show who gave the training.</p>
