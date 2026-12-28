@@ -4,11 +4,12 @@
 
 **Owner request:** the site looked AI-generated, so it should look and read like a person made it. This version replaces the V9 to V11 look. Older sections below are kept as history and no longer describe the page where they differ.
 
-- White page, one typeface (Anek Latin, self-hosted in `anek-latin.woff2`, licence in `anek-latin-LICENSE.txt`), one red. No cards, tags, section numbers, slogans, RGB light effect or projector drawing.
+- White page (dark in dark mode), one typeface (Anek Latin, self-hosted in `anek-latin.woff2`, licence in `anek-latin-LICENSE.txt`), one red. No cards, tags, section numbers, slogans, RGB light effect or projector drawing.
 - First-person text in simple words. Facts are unchanged. Write new text the same way, and never add a job story the owner has not told.
 - The only photo is the owner's portrait. The owner asked for no work photos on the site and no photos in the resume.
 - The enquiry form in the footer posts to Web3Forms (https://web3forms.com), which emails the owner and returns the visitor to `thanks.html`. The `access_key` is the owner's; Web3Forms says it is safe to show publicly. Never put the owner's mobile number on the site.
-- `index.html` uses `site.css` and has no JavaScript. `resume.html` uses `resume.css` and `resume-actions.js` (print button only).
+- Every page has Auto, Light and Dark colours: `theme.css` holds the colours, `theme.js` remembers the choice in the browser (`localStorage`). Print is always light.
+- `index.html` and `thanks.html` use `site.css`. `resume.html` uses `resume.css` and `resume-actions.js` (print button).
 
 ## V11 — One universal professional resume (29 October 2026)
 

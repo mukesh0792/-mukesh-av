@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' https://www.lightware.com https://assets.prod.lwm.lightware.com; font-src 'self'; base-uri 'self'; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' https://www.lightware.com https://assets.prod.lwm.lightware.com; font-src 'self'; base-uri 'self'; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#ffffff">
   <title>Mukesh Kumar, cinema projection and sound engineer</title>
@@ -17,12 +17,19 @@
   <meta property="og:url" content="https://mukesh0792.github.io/-mukesh-av/">
   <meta property="og:image" content="https://mukesh0792.github.io/-mukesh-av/mukesh.png">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="./site.css?v=3">
+  <link rel="stylesheet" href="./theme.css?v=1">
+  <link rel="stylesheet" href="./site.css?v=4">
+  <script src="./theme.js?v=1"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="wrap top" id="top">
     <a class="name" href="#top">Mukesh Kumar</a>
+    <div class="theme" role="group" aria-label="Page colours" hidden>
+      <button type="button" value="auto">Auto</button>
+      <button type="button" value="light">Light</button>
+      <button type="button" value="dark">Dark</button>
+    </div>
     <nav aria-label="Main navigation">
       <a href="#work">Work</a>
       <a href="#jobs">Jobs</a>
