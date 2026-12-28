@@ -65,7 +65,7 @@ Audited the 2-page owner-uploaded PDF `Kumar Cinema Service Technician & AV.pdf`
 - Added the source CV's **Outlook email address** as a secondary contact, keeping the existing publicly published Gmail contact. Owner's **personal mobile phone number was intentionally not published**.
 - Preserved owner-corrected Qube progression: Engineer (Jul 2011), Senior Engineer (Jul 2015), Team Coordinator (May 2023), with PVR INOX from 26 Dec 2024. The source PDF's combined Team Coordinator tenure conflicts with these newer direct confirmations.
 - The PDF states 14+ years; the website retains **automatically calculated experience starting July 2011** instead of the stale rounded figure.
-- The owner confirmed **80+ screens** on 28 December 2026, and it is now shown for the PVR INOX role. The PDF's **99%+ uptime** is not published, and the owner asked for no uptime or downtime percentage for PVR INOX.
+- The owner confirmed on 28 December 2026 that the PVR INOX role now covers **71 screens**, all in Rajasthan (down from 80+), and the site shows 71. The PDF's **99%+ uptime** is not published, and the owner asked for no uptime or downtime percentage for PVR INOX.
 - Website retains Diploma in Computer Hardware & Networking (IHT Moradabad, 2010); earlier-school qualifications, passport status and 30-day notice are omitted from evergreen public portfolio content because they are less important or may become stale.
 - The user's uploaded source PDF is **not** copied or linked on the public website.
 
