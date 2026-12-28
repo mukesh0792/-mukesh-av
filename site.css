@@ -68,7 +68,6 @@ footer h2{margin-bottom:12px}
 .enquiry textarea{resize:vertical}
 .enquiry button{padding:10px 28px;border:0;background:var(--ink);color:#fff;font:inherit;font-weight:600;cursor:pointer}
 .enquiry button:hover{text-decoration:underline}
-.enquiry .note{font-size:15px;margin-top:12px}
 .mail{font-size:clamp(23px,4.2vw,42px);font-weight:600;line-height:1.3;margin-block:20px 12px;overflow-wrap:anywhere}
 .fine{font-size:15px;margin-top:32px}
 
