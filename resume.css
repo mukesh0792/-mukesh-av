@@ -1,27 +1,28 @@
 @font-face{font-family:"Anek Latin";src:url("./anek-latin.woff2") format("woff2");font-weight:100 800;font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#1f1718;font:400 17px/1.5 "Anek Latin",system-ui,sans-serif}
-a{color:#a81c28;text-underline-offset:.2em}
-:focus-visible{outline:3px solid #a81c28;outline-offset:3px}
-.skip{position:absolute;left:12px;top:-60px;background:#1f1718;color:#fff;padding:10px 14px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Anek Latin",system-ui,sans-serif}
+a{color:var(--red);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--bg);padding:10px 14px}
 .skip:focus{top:12px}
 .resume-bar,.resume-shell,.resume-footer{width:min(100% - 40px,760px);margin-inline:auto}
 .resume-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-block:18px}
-.resume-bar button{font:inherit;color:#fff;background:#a81c28;border:0;padding:9px 16px;cursor:pointer}
-.resume-bar button:hover{background:#87131e}
+.resume-bar>a{margin-right:auto}
+.resume-bar .print{font:inherit;color:#fff;background:var(--band);border:0;padding:9px 16px;cursor:pointer}
+.resume-bar .print:hover{text-decoration:underline}
 .resume-person{font-size:46px;font-weight:700;letter-spacing:-.015em;line-height:1.1;margin:28px 0 0}
 .resume-role{font-size:21px;margin:4px 0 14px}
 .resume-contactline{margin:0 0 4px;overflow-wrap:anywhere}
 .sep{padding-inline:8px}
 .cv-section{margin-top:30px}
-h2{font-size:22px;font-weight:700;line-height:1.25;margin:0 0 10px;padding-bottom:5px;border-bottom:1px solid #1f1718}
+h2{font-size:22px;font-weight:700;line-height:1.25;margin:0 0 10px;padding-bottom:5px;border-bottom:1px solid var(--ink)}
 h3{font-size:18px;font-weight:650;margin:0}
 .cv-section p{margin:0 0 8px}
 .cv-section ul{margin:6px 0 0;padding-left:20px}
 .cv-section li{margin-bottom:4px}
 .cv-job{margin-bottom:18px;break-inside:avoid}
 .cv-job-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 16px}
-.cv-dates,.cv-section .cv-employer,.resume-footer{color:#5d5152}
+.cv-dates,.cv-section .cv-employer,.resume-footer{color:var(--soft)}
 .cv-section .cv-employer{margin:0}
 .resume-footer{font-size:15px;padding-block:36px}
 @media print{

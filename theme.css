@@ -1,0 +1,13 @@
+/* Colours for every page, and the Auto / Light / Dark buttons. Dark applies on screen only, so print stays light. */
+:root{--bg:#fff;--ink:#1f1718;--soft:#5d5152;--red:#a81c28;--line:#ddd5d3;--band:#a81c28;color-scheme:light}
+@media screen{
+  :root[data-theme=dark]{--bg:#191314;--ink:#efe8e6;--soft:#b8aba9;--red:#ff9a9c;--line:#40353a;--band:#74121c;color-scheme:dark}
+}
+@media screen and (prefers-color-scheme:dark){
+  :root:not([data-theme]){--bg:#191314;--ink:#efe8e6;--soft:#b8aba9;--red:#ff9a9c;--line:#40353a;--band:#74121c;color-scheme:dark}
+}
+.theme{display:flex;border:1px solid var(--line)}
+.theme button{margin:0;padding:7px 11px;border:0;background:none;color:var(--soft);font:inherit;font-size:16px;line-height:1.4;cursor:pointer}
+.theme button:hover{background:none;color:var(--ink);text-decoration:underline}
+.theme button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media print{.theme{display:none}}

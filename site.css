@@ -1,8 +1,7 @@
 @font-face{font-family:"Anek Latin";src:url("./anek-latin.woff2") format("woff2");font-weight:100 800;font-display:swap}
-:root{--ink:#1f1718;--soft:#5d5152;--red:#a81c28;--line:#ddd5d3;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 "Anek Latin",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "Anek Latin",system-ui,sans-serif}
 .wrap{width:min(100% - 40px,1080px);margin-inline:auto}
 a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:.2em}
 a:hover{text-decoration-thickness:2px}
@@ -13,12 +12,13 @@ h1{font-size:clamp(38px,5.4vw,62px);max-width:14em;text-wrap:balance}
 h2{font-size:clamp(30px,3.6vw,40px)}
 h3{font-size:22px;font-weight:650;line-height:1.25}
 small{font-size:inherit;font-weight:400;color:var(--soft)}
-.skip-link{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px}
+.skip-link{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--bg);padding:10px 14px}
 .skip-link:focus{top:12px}
 
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;padding-block:20px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding-block:20px}
 .name{font-weight:700;font-size:20px;color:inherit;text-decoration:none}
-.top nav{display:flex;flex-wrap:wrap;gap:0 20px;margin-left:-4px}
+.top nav{display:flex;flex-wrap:wrap;gap:0 20px;margin-left:auto}
+.top .theme{order:1}
 .top nav a{color:inherit;text-decoration:none;padding:8px 4px}
 .top nav a:hover{text-decoration:underline}
 
@@ -50,6 +50,8 @@ section h2{margin-bottom:28px}
 .certs li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;align-items:center;padding-block:16px;border-top:1px solid var(--line)}
 .certs li:last-child{border-bottom:1px solid var(--line)}
 .certs img{width:110px;height:48px;object-fit:contain;object-position:left center}
+:root[data-theme=dark] .certs img{background:#fff;padding:4px 6px;object-position:center}
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme]) .certs img{background:#fff;padding:4px 6px;object-position:center}}
 .certs b{font-weight:600}
 .certs p{color:var(--soft)}
 .certs p b{color:var(--ink);margin-right:6px}
@@ -57,16 +59,16 @@ section h2{margin-bottom:28px}
 .projects{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:56px}
 .projects p{margin-top:12px}
 
-footer{background:var(--red);color:#fff;margin-top:80px;padding-block:52px 36px}
+footer{background:var(--band);color:#fff;margin-top:80px;padding-block:52px 36px}
 footer a{color:#fff}
 footer :focus-visible{outline-color:#fff}
 footer h2{margin-bottom:12px}
 .enquiry{max-width:560px;margin-block:24px 36px}
 .enquiry label{display:block;font-weight:600;margin-bottom:4px}
-.enquiry input,.enquiry textarea{display:block;width:100%;margin-bottom:18px;padding:10px 12px;border:0;border-radius:0;background:#fff;color:var(--ink);font:inherit}
+.enquiry input,.enquiry textarea{display:block;width:100%;margin-bottom:18px;padding:10px 12px;border:0;border-radius:0;background:var(--bg);color:var(--ink);font:inherit}
 .enquiry [hidden]{display:none}
 .enquiry textarea{resize:vertical}
-.enquiry button{padding:10px 28px;border:0;background:var(--ink);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.enquiry button{padding:10px 28px;border:0;background:var(--ink);color:var(--bg);font:inherit;font-weight:600;cursor:pointer}
 .enquiry button:hover{text-decoration:underline}
 .mail{font-size:clamp(23px,4.2vw,42px);font-weight:600;line-height:1.3;margin-block:20px 12px;overflow-wrap:anywhere}
 .fine{font-size:15px;margin-top:32px}
@@ -74,7 +76,8 @@ footer h2{margin-bottom:12px}
 @media(max-width:760px){
   .intro{grid-template-columns:1fr;gap:28px;padding-block:20px 40px}
   .intro img{width:180px;order:-1}
-  .top nav{gap:0 9px;font-size:17px}
+  .top{justify-content:space-between;column-gap:12px}
+  .top nav{gap:0 5px;font-size:16.5px;margin-left:-4px;width:100%;order:2}
   .kit div,.employer{grid-template-columns:1fr}
   .days{columns:1;margin-top:32px}
   .employer li span{display:block}
