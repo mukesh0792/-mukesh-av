@@ -27,22 +27,14 @@ small{font-size:inherit;font-weight:400;color:var(--soft)}
 .intro img{width:100%;height:auto;display:block}
 .links a,.also a{display:inline-block;padding-block:6px;margin-right:22px}
 
-figure{margin:0}
-figure img{display:block;width:100%;height:auto}
-figcaption{color:var(--soft);font-size:16px;margin-top:8px}
-.pattern{background:#000}
-.pattern figcaption{color:#d9d2d0;margin-top:0;padding-block:10px 14px}
-
 section h2{margin-bottom:28px}
-#work h2{margin-top:56px}
 .kit{border-bottom:1px solid var(--line)}
 .kit div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 24px;padding-block:14px;border-top:1px solid var(--line)}
 .kit dt{font-weight:650}
 .kit dd{max-width:38em}
-.days{columns:2;column-gap:56px;margin-top:40px}
+.days{columns:3;column-gap:40px;margin-top:40px}
 .days div{break-inside:avoid;margin-bottom:28px}
 .days p{margin-top:6px}
-.days figure{margin-top:20px}
 
 #jobs,#certificates,#projects{padding-top:64px}
 .employer{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 24px;padding-bottom:12px}
