@@ -7,6 +7,7 @@
 - White page, one typeface (Anek Latin, self-hosted in `anek-latin.woff2`, licence in `anek-latin-LICENSE.txt`), one red. No cards, tags, section numbers, slogans, RGB light effect or projector drawing.
 - First-person text in simple words. Facts are unchanged. Write new text the same way, and never add a job story the owner has not told.
 - The only photo is the owner's portrait. The owner asked for no work photos on the site and no photos in the resume.
+- The enquiry form in the footer posts to Web3Forms (https://web3forms.com), which emails the owner and returns the visitor to `thanks.html`. The `access_key` is the owner's; Web3Forms says it is safe to show publicly. Never put the owner's mobile number on the site.
 - `index.html` uses `site.css` and has no JavaScript. `resume.html` uses `resume.css` and `resume-actions.js` (print button only).
 
 ## V11 — One universal professional resume (29 October 2026)
@@ -186,7 +187,7 @@ The older public `resume.html` summary has become a **resume selector** offering
 - Document-level Content Security Policy (CSP) restricts scripts, images, CSS, forms, framing, third-party fetches, embedded objects and base URLs.
 - IMPORTANT: Meta CSP is not equivalent to **HTTP response security headers**. GitHub Pages does not permit custom response headers for project Pages. Directives such as \`frame-ancestors\` and \`sandbox\` **cannot be enforced through HTML meta CSP**; to enforce headers use a reverse proxy/CDN with header support, then verify browser response headers.
 - Untrusted user data is never rendered into HTML; the only script is the print button on the resume.
-- Contact button invokes the visitor's email client; this is intentionally **not represented as a server-side enquiry form**. There is no outbound API collection.
+- The email links open the visitor's email client. The enquiry form is the only outbound collection; CSP `form-action` allows only this site and `https://api.web3forms.com`.
 - No API keys, credentials or production/internal operational logs should be committed. Avoid uploading confidential site photos, identifiable equipment serial numbers or sensitive documents.
 - Static site cannot guarantee protection against hosting-account compromise; secure GitHub account with 2FA/passkeys, restrict repo writers, protect \`main\` and review dependencies/changes.
 - Existing legacy assets (including the old PDF and optional OEM logos) remain in repository history; audit and remove or replace when appropriate. Deleting from HEAD does not erase Git history.
