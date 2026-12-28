@@ -6,7 +6,7 @@
 
 - White page, one typeface (Anek Latin, self-hosted in `anek-latin.woff2`, licence in `anek-latin-LICENSE.txt`), one red. No cards, tags, section numbers, slogans, RGB light effect or projector drawing.
 - First-person text in simple words. Facts are unchanged. Write new text the same way, and never add a job story the owner has not told.
-- Photos `test-pattern.jpg` and `projector-part.jpg` come from the owner's own work photos. Do not publish photos that show serial numbers or barcodes.
+- The only photo is the owner's portrait. The owner asked for no work photos on the site and no photos in the resume.
 - `index.html` uses `site.css` and has no JavaScript. `resume.html` uses `resume.css` and `resume-actions.js` (print button only).
 
 ## V11 — One universal professional resume (29 October 2026)
